@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Cristhian German Ramirez Ruiz" />
+    <link rel="icon" type="image/svg+xml" href="./assets/imgs/icons/Logo.svg" />
+    <link rel="stylesheet" href="./styles.css">
+    <title>Blog - Inicio</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+      .logo img { width:80px; height:80px; }
+      .post-card img { width:100%; height:auto; object-fit:cover; }
+      .post-footer img { width:24px; height:24px; margin-left:8px; }
+      .nav-btn img { width:32px; height:32px; margin-right:8px; }
+      .time-small { font-size:0.9rem; color:#6c757d; }
+    </style>
+  </head>
+  <body>
+    <div class="stars"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+
+    <!-- Header con logo -->
+    <header>
+      <div class="container d-flex align-items-center">
+        <div class="logo">
+          <img src="./assets/imgs/icons/Logo.svg" alt="Logo del blog" class="icono">
+        </div>
+        <h1 class="ms-3 h4 mb-0">Mi Blog</h1>
+      </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-glass navbar-fixed-top shadow-sm">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <button class="btn btn-outline-primary nav-btn d-flex align-items-center" onclick="window.location.href='index.html'">
+                <img src="./assets/imgs/icons/home.svg" alt="Inicio"> Inicio
+              </button>
+            </li>
+            <li class="nav-item ms-2">
+              <button class="btn btn-outline-primary nav-btn d-flex align-items-center" onclick="window.location.href='about.html'">
+                <img src="./assets/imgs/icons/info.svg" alt="Acerca de mí"> Acerca de mí
+              </button>
+            </li>
+            <li class="nav-item ms-2">
+              <button class="btn btn-outline-primary nav-btn d-flex align-items-center" onclick="window.location.href='contacto.html'">
+                <img src="./assets/imgs/icons/chat.svg" alt="Contacto"> Contacto
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    
+    <main class="container my-5">
+      <section class="row g-4">
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/icons/Logo.svg" class="img-fluid rounded-start animate-zoom zoom-hover" alt="My image">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body d-flex flex-column h-100">
+                  <h2 class="card-title h4">Información de contacto</h2>
+                  <h3 class="h6 text-muted">Contacta conmigo</h3>
+
+                  <ul class="list-unstyled">
+                    <li>
+                        <p>
+                            <img src="./assets/imgs/icons/mail.svg" alt="Email icon" class="me-2"> <a href="mailto: ramirezruizcristhiangerman16@gmail.com">ramirezruizcristhiangerman16@gmail.com</a>
+                        </p>
+                        <p>
+                            <img src="./assets/imgs/icons/phone.svg" alt="Phone icon" class="me-2"> <a href="tel:+523781035689">+52 378 103 5689</a>
+                        </p>
+                        <p>
+                            <img src="./assets/imgs/icons/instagram.svg" alt="Intagram icon" class="me-2"> <a href="https://www.instagram.com/cristhian_gr2004/" target="_blank">@cristhian_gr2004</a>
+                        </p>
+
+                    </li>
+                  </ul>
+
+                  <div class="d-flex align-items-center post-footer mt-auto">
+                    <p class="mb-0">¡Ten un buen día!</p>
+                    <img src="./assets/imgs/icons/share.svg" alt="Share">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+# --- Dependencias de Node (LO MÁS IMPORTANTE) ---
+node_modules/
+
+# --- Archivos generados por Sass ---
+# Si compilas SASS y se genera un .css.map, generalmente no es vital subirlo.
+*.css.map
+.sass-cache/
+
+# --- Archivos del Sistema Operativo (Linux/Mac/Windows) ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Archivos de configuración del editor (VS Code) ---
+# A menudo contienen rutas locales o configuraciones personales que no sirven a otros.
+.vscode/
+
+# --- Logs de errores de NPM ---
+# Si algo falla al instalar, crea estos archivos que no quieres en el repo.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

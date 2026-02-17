@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Cristhian German Ramirez Ruiz" />
+    <link rel="icon" type="image/svg+xml" href="./assets/imgs/icons/Logo.svg" />
+    <link rel="stylesheet" href="./styles.css">
+    <title>Blog - Inicio</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+      .logo img { width:80px; height:80px; }
+      .post-card img { width:100%; height:auto; object-fit:cover; }
+      .post-footer img { width:24px; height:24px; margin-left:8px; }
+      .nav-btn img { width:32px; height:32px; margin-right:8px; }
+      .time-small { font-size:0.9rem; color:#6c757d; }
+    </style>
+  </head>
+  <body>
+    <div class="stars"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+
+    <!-- Header con logo -->
+    <header>
+      <div class="container d-flex align-items-center">
+        <div class="logo">
+          <img src="./assets/imgs/icons/Logo.svg" alt="Logo del blog" class="icono">
+        </div>
+        <h1 class="ms-3 h4 mb-0">Mi Blog</h1>
+      </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-glass navbar-fixed-top shadow-sm">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span>
+            <img src="./assets/imgs/icons/Logo.svg" alt="Menu" style="width:36px; height:36px;">
+          </span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <button class="btn btn-outline-primary nav-btn d-flex align-items-center" onclick="window.location.href='index.html'">
+                <img src="./assets/imgs/icons/home.svg" alt="Inicio"> Inicio
+              </button>
+            </li>
+            <li class="nav-item ms-2">
+              <button class="btn btn-outline-primary nav-btn d-flex align-items-center" onclick="window.location.href='about.html'">
+                <img src="./assets/imgs/icons/info.svg" alt="Acerca de mí"> Acerca de mí
+              </button>
+            </li>
+            <li class="nav-item ms-2">
+              <button class="btn btn-outline-primary nav-btn d-flex align-items-center" onclick="window.location.href='contacto.html'">
+                <img src="./assets/imgs/icons/chat.svg" alt="Contacto"> Contacto
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sección de posts -->
+    <main class="container my-5">
+      <section class="row g-4">
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/post/post-6.jpg" class="img-fluid rounded-start" alt="My image">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h2 class="card-title h4">¡Feliz fin de semana!</h2>
+                  <h3 class="h6 text-muted">Fin de semana de pruebas y whisky 🥃</h3>
+                  <p class="time-small"><time datetime="2026-02-14">Published: 14-02-2026</time></p>
+                  <p class="card-text">Este fin de semana he estado probando diferentes cosas en mi blog, y he aprendido mucho sobre el desarrollo web. Algo que he aprendido es que no todo lo que parece difícil es realmente difícil, y que con práctica y paciencia se puede lograr cualquier cosa. Además, he descubierto que el programar con un trago de whisky a la mano es una forma muy divertida de programar sin sentirme trizte por estar solo.</p>
+                  <div class="d-flex align-items-center post-footer">
+                    <p class="mb-0">Comentarios (0)</p>
+                    <img src="./assets/imgs/icons/like.svg" alt="Like">
+                    <img src="./assets/imgs/icons/love.svg" alt="Love">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/post/post-5.jpg" class="img-fluid rounded-start" alt="Los Tepalcates">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h2 class="card-title h4">Los Tepalcates</h2>
+                  <h3 class="h6 text-muted">Restaurante mexicano en Palo Alto 🇲🇽</h3>
+                  <p class="time-small"><time datetime="2026-01-31">Published: 31-01-2026</time></p>
+                  <p class="card-text">Llendo al pueblo de donde es originaria mi familia, se encuentra este restaurante de cominda méxcana a la altura de palo alto, su nombre es <cite>Los Tepalcates</cite>. Se los recomiendo mucho, a parte de vender comida, tambien venden dulces, plantas y artesanias.</p>
+                  <div class="d-flex align-items-center post-footer">
+                    <p class="mb-0">Comentarios (0)</p>
+                    <img src="./assets/imgs/icons/like.svg" alt="Like">
+                    <img src="./assets/imgs/icons/love.svg" alt="Love">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/post/post-4.jpg" class="img-fluid rounded-start" alt="My image">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h2 class="card-title h4">Tal cual</h2>
+                  <h3 class="h6 text-muted">La trizte realidad 😥</h3>
+                  <p class="time-small"><time datetime="2026-02-14">Published: 14-02-2026</time></p>
+                  <p class="card-text">Cualquier estudiante de ingeniería tiene al menos dos de estas tres.</p>
+                  <div class="d-flex align-items-center post-footer">
+                    <p class="mb-0">Comentarios (0)</p>
+                    <img src="./assets/imgs/icons/like.svg" alt="Like">
+                    <img src="./assets/imgs/icons/love.svg" alt="Love">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/post/post-3.jpg" class="img-fluid rounded-start" alt="My image">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h2 class="card-title h4">Mi cumpleaños número 21</h2>
+                  <h3 class="h6 text-muted">No hay nada mejor que festejar en familia 🥳</h3>
+                  <p class="time-small"><time datetime="2025-10-18">Published: 18-10-2025</time></p>
+                  <p class="card-text">Me sentí muy feliz de celebrar mi cumpleaños con mi familia, fue una gran experiencia. Tecnicamente en ese momento no era mi cumpleaños, pero lo festejamos antes junto con mi padrino ya que nuestros cumpleaños se separan por una semana, ademas, estabamos festejando la graduación de mi hermano, asique aplicamos un 3 en uno, para festejar la graduación de mi hermano, el cumpleaños de mi padrino y mi cumpleaños.</p>
+                  <div class="d-flex align-items-center post-footer">
+                    <p class="mb-0">Comentarios (0)</p>
+                    <img src="./assets/imgs/icons/like.svg" alt="Like">
+                    <img src="./assets/imgs/icons/love.svg" alt="Love">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/post/post-2.jpg" class="img-fluid rounded-start" alt="My image">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h2 class="card-title h4">La graduación de mi hermano</h2>
+                  <h3 class="h6 text-muted">Un momento inolvidable 🎓</h3>
+                  <p class="time-small"><time datetime="2025-02-01">Published: 01-02-2025</time></p>
+                  <p class="card-text">Por si alguien aún no lo sabía, mi hermano rodrigo es autista, por lo que toda la vida ha sido un reto para él y para todos, pero ese día logramos hacer lo que mucha gente nos decía que era imposible, mi hermano se egresó de la carrera de diseño gráfico digital de la UNID despues de años de sacrificio y muchos gastos. Estoy argulloso porque al final lo logró, y sobre todo porque Rodrigo le cerro el osico a toda la gente que nos decía que no podía hacerlo.</p>
+                  <div class="d-flex align-items-center post-footer">
+                    <p class="mb-0">Comentarios (0)</p>
+                    <img src="./assets/imgs/icons/like.svg" alt="Like">
+                    <img src="./assets/imgs/icons/love.svg" alt="Love">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-12">
+          <div class="card post-card shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="./assets/imgs/post/post-1.jpg" class="img-fluid rounded-start" alt="My image">
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h2 class="card-title h4">Donde comenzó todo</h2>
+                  <h3 class="h6 text-muted">Mi primer videojuego</h3>
+                  <p class="time-small"><time datetime="2026-02-14">Published: 14-02-2026</time></p>
+                  <p class="card-text">Este es el Burnoun Paradice City, el primer videojuego de consola que jugué, unos meses despues del fallecimeinto de mi papá, mi mamá nos compró a rodrigo y a mi un Xbox 360 junto con este juego. cuando lo inicié por primera vez, quedé encantado con el nivel de detalle que tenian los carros, sonido que hacian, la música de la radio. con muchas cosas, este juego me hizo enamorarme del mundo de los videojuegos. Me plantó la idea de: <cite>¿Y si pudiera crear mis propios videojuegos?</cite>. y en parte gracias a eso estoy donde estoy actualmente.</p>
+                  <div class="d-flex align-items-center post-footer">
+                    <p class="mb-0">Comentarios (0)</p>
+                    <img src="./assets/imgs/icons/like.svg" alt="Like">
+                    <img src="./assets/imgs/icons/love.svg" alt="Love">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

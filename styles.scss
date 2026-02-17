@@ -1,0 +1,338 @@
+@import "./node_modules/bootstrap/scss/bootstrap.scss";
+@import "./node_modules/bootstrap/scss/functions";
+@import "./node_modules/bootstrap/scss/variables";
+@import "./node_modules/bootstrap/scss/variables-dark";
+
+header {
+  /* From https://css.glass */
+    background: rgba(39, 76, 119, 0.22);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4.5px);
+    -webkit-backdrop-filter: blur(4.5px);
+    color : #E7ECEF;
+}
+
+.navbar {
+    background: rgba(96, 150, 186, 0.19) !important; // Sobrescribe estilos de Bootstrap
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(3.9px);
+    -webkit-backdrop-filter: blur(3.9px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); // Opcional: borde sutil
+    border-radius: 16px !important;
+    color: white;
+    border: none;
+    font-size: 16px;
+    padding: 5px 5px;
+    margin: 20px 20px; // Centrado horizontal con margen vertical
+
+
+    // Ajuste de colores del texto para que se vean bien sobre el fondo transparente
+    .navbar-brand, .h4, h1 {
+        color: #fff !important;
+    }
+
+    .icono {
+        width: 48px !important;
+        height: 48px !important;
+    }
+}
+
+.navbar-collapse {
+    margin-top: 15px; // Espacio entre el botón de hamburguesa y el primer botón
+    
+    // En pantallas grandes (Desktop), quitamos ese margen superior porque los botones están a la derecha
+    @media (min-width: 992px) { 
+        margin-top: 0;
+    }
+
+    .icono{
+        width: 48px !important;
+        height: 48px !important;
+        margin-right: 15px !important;
+    }
+}
+
+
+.post-card {
+    background: rgba(163, 206, 241, 0.14) !important; // Sobrescribe el fondo blanco de Bootstrap
+    border: 1px solid rgba(255, 255, 255, 0.3); // Borde sutil para resaltar el efecto vidrio
+    border-radius: 16px !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(6.3px);
+    -webkit-backdrop-filter: blur(6.3px);
+    padding: 20px;
+    margin-bottom: 20px; // 'margin' general puede desalinear la grid, mejor margin-bottom
+    color: #E7ECEF;
+    animation: parallax-scroll 0.5s ease-out;
+    transition: filter 0.5s ease;
+
+    // Aseguramos que el texto dentro de la tarjeta herede el color claro o lo forzamos
+    .card-title, .h4, h2 {
+        color: #ffffff;
+    }
+    
+    .text-muted {
+        color: rgba(231, 236, 239, 0.7) !important; // Hacemos el texto "muted" más visible sobre fondo oscuro/transparente
+    }
+
+    .card-text {
+        color: #E7ECEF;
+    }
+
+    p {
+        color: #E7ECEF;
+    }
+
+    .card-body {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .post-footer {
+        margin-top: auto;
+        align-self: flex-end;
+    }
+
+    // Definición de la animación si no existe
+    @keyframes parallax-scroll {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+}
+
+// Animación de Zoom In
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-zoom {
+  animation: zoomIn 0.8s ease-out forwards;
+}
+
+// Opcional: Si quieres que haga zoom al pasar el mouse (hover)
+.hover-zoom {
+    transition: transform 0.3s ease;
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+
+.zoom-hover {
+  transition: transform 0.3s ease; /* Suaviza el cambio */
+}
+
+.zoom-hover:hover {
+  transform: scale(1.1); /* Aumenta el tamaño un 10% */
+}
+
+.frase-lateral {
+  background: rgba(163, 206, 241, 0.14) !important; // Sobrescribe el fondo blanco de Bootstrap
+    border-radius: 16px !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(6.3px);
+    -webkit-backdrop-filter: blur(6.3px);
+    animation: parallax-scroll 0.5s ease-out;
+    transition: filter 0.5s ease;
+
+    h4 {
+        color: #ffffff;
+    }
+
+    p {
+        color: #E7ECEF;
+    }
+}
+
+// ...existing code...
+
+// FONDO ANIMADO DE ESTRELLAS
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #0b0b2b, #1b2735 70%, #090a0f);
+    background-attachment: fixed;
+    // Quitamos overflow: hidden para permitir scroll si el contenido es largo, 
+    // pero lo mantenemos en x para evitar scroll horizontal por las animaciones.
+    overflow-x: hidden; 
+    position: relative;
+    z-index: -2;
+}
+  
+.stars {
+    width: 1px;
+    height: 1px;
+    position: fixed; // Cambiado a fixed para que el fondo no se mueva al hacer scroll
+    top: 0;
+    left: 0;
+    background: white;
+    box-shadow: 2vw 5vh 2px white, 10vw 8vh 2px white, 15vw 15vh 1px white,
+      22vw 22vh 1px white, 28vw 12vh 2px white, 32vw 32vh 1px white,
+      38vw 18vh 2px white, 42vw 35vh 1px white, 48vw 25vh 2px white,
+      53vw 42vh 1px white, 58vw 15vh 2px white, 63vw 38vh 1px white,
+      68vw 28vh 2px white, 73vw 45vh 1px white, 78vw 32vh 2px white,
+      83vw 48vh 1px white, 88vw 20vh 2px white, 93vw 52vh 1px white,
+      98vw 35vh 2px white, 5vw 60vh 1px white, 12vw 65vh 2px white,
+      18vw 72vh 1px white, 25vw 78vh 2px white, 30vw 85vh 1px white,
+      35vw 68vh 2px white, 40vw 82vh 1px white, 45vw 92vh 2px white,
+      50vw 75vh 1px white, 55vw 88vh 2px white, 60vw 95vh 1px white,
+      65vw 72vh 2px white, 70vw 85vh 1px white, 75vw 78vh 2px white,
+      80vw 92vh 1px white, 85vw 82vh 2px white, 90vw 88vh 1px white,
+      95vw 75vh 2px white;
+    animation: twinkle 8s infinite linear;
+    z-index: -1;
+}
+
+/* Additional twinkling stars with different animation timing */
+.stars::after {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    background: white;
+    box-shadow: 8vw 12vh 2px white, 16vw 18vh 1px white, 24vw 25vh 2px white,
+      33vw 15vh 1px white, 41vw 28vh 2px white, 49vw 35vh 1px white,
+      57vw 22vh 2px white, 65vw 42vh 1px white, 73vw 28vh 2px white,
+      81vw 48vh 1px white, 89vw 32vh 2px white, 97vw 45vh 1px white,
+      3vw 68vh 2px white, 11vw 75vh 1px white, 19vw 82vh 2px white,
+      27vw 88vh 1px white, 35vw 72vh 2px white, 43vw 85vh 1px white,
+      51vw 92vh 2px white, 59vw 78vh 1px white;
+    animation: twinkle 6s infinite linear reverse;
+}
+  
+.shooting-star {
+    position: fixed; // Fixed para que siempre se vean en pantalla
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, white, transparent);
+    animation: shoot 3s infinite ease-in;
+    z-index: -1;
+}
+  
+.shooting-star:nth-child(1) {
+    top: 20%;
+    left: -100px;
+    animation-delay: 0s;
+}
+  
+.shooting-star:nth-child(2) {
+    top: 35%;
+    left: -100px;
+    animation-delay: 1s;
+}
+  
+.shooting-star:nth-child(3) {
+    top: 50%;
+    left: -100px;
+    animation-delay: 2s;
+}
+  
+@keyframes twinkle {
+    0%,
+    100% {
+      opacity: 0.8;
+    }
+    50% {
+      opacity: 0.4;
+    }
+}
+  
+@keyframes shoot {
+    0% {
+      transform: translateX(0) translateY(0) rotate(25deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(120vw) translateY(50vh) rotate(25deg);
+      opacity: 0;
+    }
+}
+
+// ...existing code...
+
+// ESTILOS PERSONALIZADOS PARA BOTONES DEL MENÚ
+.btn-outline-primary { 
+// O si prefieres usar la clase especifica: .boton-menu {
+    display: inline-flex !important;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 15px;
+    
+    // Variables locales para el botón
+    --clr-font-main: hsla(0, 0%, 20%, 1);
+    --btn-bg-1: #6096BA;
+    --btn-bg-2: #274C77;
+    --btn-bg-color: hsla(360, 100%, 100%, 1);
+    --radii: 1.5em;
+
+    cursor: pointer;
+    padding: 0.9em 1.4em !important;
+    min-width: 175px;
+    min-height: 42px;
+    width: 200px;
+    max-width: 200px;
+    max-height: 42px;
+    font-size: 1rem;
+    font-weight: 400;
+    transition: 1.5s;
+    background-size: 280% auto;
+    background-image: linear-gradient(
+        325deg,
+        var(--btn-bg-2) 0%,
+        var(--btn-bg-1) 55%,
+        var(--btn-bg-2) 90%
+    );
+    border: none !important;
+    border-radius: var(--radii) !important;
+    color: var(--btn-bg-color) !important;
+    box-shadow:
+        0px 0px 20px rgba(71, 184, 255, 0.5),
+        0px 5px 5px -1px rgba(58, 125, 233, 0.25),
+        inset 4px 4px 8px rgba(175, 230, 255, 0.5),
+        inset -4px -4px 8px rgba(19, 95, 216, 0.35);
+
+    &:hover {
+        background-position: right top;
+        color: white !important; // Asegura que el texto siga blanco
+    }
+
+    &:is(:focus, :focus-visible, :active) {
+        outline: none;
+        box-shadow:
+            0 0 0 3px var(--btn-bg-color),
+            0 0 0 6px var(--btn-bg-2);
+    }
+
+    // Ajuste para las imágenes dentro del botón (tus iconos)
+    img {
+        width: 24px !important; // Ajustado para que quepa mejor
+        height: 24px !important;
+        margin-right: 8px;
+    }
+
+    margin-bottom: 15px; 
+
+    // En pantallas grandes (Desktop), quitamos ese margen inferior si no es necesario
+    @media (min-width: 992px) { 
+        margin-bottom: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-outline-primary {
+        transition: linear;
+    }
+}
+
+.me-2{
+    margin-right: 15px !important;
+    width: 48px !important;
+    height: 48px !important;
+}
